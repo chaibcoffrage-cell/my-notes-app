@@ -1,0 +1,3 @@
+*.apk binary
+*.exe binary
+latest.json -text
